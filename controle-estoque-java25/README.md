@@ -248,7 +248,7 @@ O menu da esquerda alterna entre **Produtos**, **Categorias**, **Fornecedores** 
 | Exceções próprias | pacote `exception` |
 | Validação de dados | `Validador` |
 
-O diagrama de classes está em `DIAGRAMA.md` (código Mermaid; cole em mermaid.live para ver e exportar a imagem).
+Os diagramas estão em Mermaid, que o GitHub desenha direto na página: `DIAGRAMA-SIMPLES.md` (4 desenhos fáceis de entender) e `DIAGRAMA.md` (versão detalhada, com classes, sequência e estados). Para exportar imagem, cole o código de um bloco, sem as linhas de ```, em mermaid.live.
 
 ---
 
