@@ -1,0 +1,8 @@
+# compilados
+out/
+*.class
+# IDEs
+.idea/
+.vscode/
+*.iml
+.DS_Store
