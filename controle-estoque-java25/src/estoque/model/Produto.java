@@ -75,8 +75,9 @@ public abstract sealed class Produto implements Identificavel, Alertavel
     public void setCategoria(Categoria categoria) { this.categoria = categoria; }
     public void setFornecedor(Fornecedor fornecedor) { this.fornecedor = fornecedor; }
 
+    /** Uma linha curta por produto, para caber na tela do console. */
     @Override public String toString() {
-        return String.format(java.util.Locale.forLanguageTag("pt-BR"), "[%d] %s | R$ %.2f | qtd: %d (mín. %d) | %s | %s | %s", id, nome, preco,
-                quantidade, estoqueMinimo, categoria.nome(), fornecedor.nome(), detalhes());
+        return String.format(java.util.Locale.forLanguageTag("pt-BR"), "[%d] %s | R$ %.2f | qtd: %d (mín. %d) | %s",
+                id, nome, preco, quantidade, estoqueMinimo, detalhes());
     }
 }
